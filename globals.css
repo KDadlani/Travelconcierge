@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to soft pastel color scheme for calming travel experience */
+  --background: #f6f1e5; /* Cream */
+  --foreground: #4b5563; /* Dark Neutral for text */
+  --card: #ffffff; /* White for cards */
+  --card-foreground: #4b5563; /* Dark Neutral for card text */
+  --popover: #e7d6d1; /* Dusty Rose for popovers */
+  --popover-foreground: #4b5563; /* Dark Neutral for popover text */
+  --primary: #b4c8b1; /* Sage Green for primary actions */
+  --primary-foreground: #ffffff; /* White for text on primary buttons */
+  --secondary: #e3d8e2; /* Soft Lavender for secondary elements */
+  --secondary-foreground: #4b5563; /* Dark Neutral for secondary text */
+  --muted: #d3b8d3; /* Light Lavender for muted text */
+  --muted-foreground: #6b7280; /* Slightly lighter for muted text */
+  --accent: #d3b8d3; /* Light Lavender for accents */
+  --accent-foreground: #4b5563; /* Dark Neutral for accent text */
+  --destructive: #ea580c; /* Orange for alerts */
+  --destructive-foreground: #ffffff; /* White for text on alerts */
+  --border: #e7d6d1; /* Dusty Rose for borders */
+  --input: #ffffff; /* White for input fields */
+  --ring: #b4c8b1; /* Sage Green for focus rings */
+  --chart-1: #b4c8b1; /* Sage Green */
+  --chart-2: #e7d6d1; /* Dusty Rose */
+  --chart-3: #e3d8e2; /* Soft Lavender */
+  --chart-4: #d3b8d3; /* Light Lavender */
+  --chart-5: #f6f1e5; /* Cream */
+  --radius: 0.75rem; /* Slightly more rounded for softer appearance */
+  --sidebar: #ffffff; /* White for sidebar */
+  --sidebar-foreground: #4b5563; /* Dark Neutral for sidebar text */
+  --sidebar-primary: #e3d8e2; /* Soft Lavender for primary sidebar elements */
+  --sidebar-primary-foreground: #4b5563; /* Dark Neutral for primary sidebar text */
+  --sidebar-accent: #d3b8d3; /* Light Lavender for sidebar accents */
+  --sidebar-accent-foreground: #4b5563; /* Dark Neutral for sidebar accent text */
+  --sidebar-border: #e7d6d1; /* Dusty Rose for sidebar borders */
+  --sidebar-ring: #b4c8b1; /* Sage Green for sidebar focus rings */
+}
+
+.dark {
+  /* Updated dark mode to maintain pastel aesthetic with darker variants */
+  --background: #2d3748; /* Dark background */
+  --foreground: #f7fafc; /* Light text */
+  --card: #4a5568; /* Dark card background */
+  --card-foreground: #f7fafc; /* Light card text */
+  --popover: #4a5568; /* Dark popover */
+  --popover-foreground: #f7fafc; /* Light popover text */
+  --primary: #9caf88; /* Darker sage green */
+  --primary-foreground: #f7fafc; /* Light text on primary */
+  --secondary: #b8a9b8; /* Darker soft lavender */
+  --secondary-foreground: #f7fafc; /* Light text on secondary */
+  --muted: #a0a0a0; /* Darker muted */
+  --muted-foreground: #cbd5e0; /* Light muted text */
+  --accent: #b8a9b8; /* Darker lavender accent */
+  --accent-foreground: #f7fafc; /* Light accent text */
+  --destructive: #e53e3e; /* Red for alerts */
+  --destructive-foreground: #f7fafc; /* Light text on alerts */
+  --border: #718096; /* Darker border */
+  --input: #4a5568; /* Dark input */
+  --ring: #9caf88; /* Darker sage green ring */
+  --chart-1: #9caf88; /* Darker sage green */
+  --chart-2: #c4a5a0; /* Darker dusty rose */
+  --chart-3: #b8a9b8; /* Darker soft lavender */
+  --chart-4: #a0a0a0; /* Darker light lavender */
+  --chart-5: #2d3748; /* Dark cream equivalent */
+  --sidebar: #4a5568; /* Dark sidebar */
+  --sidebar-foreground: #f7fafc; /* Light sidebar text */
+  --sidebar-primary: #b8a9b8; /* Darker soft lavender */
+  --sidebar-primary-foreground: #f7fafc; /* Light primary sidebar text */
+  --sidebar-accent: #a0a0a0; /* Darker lavender accent */
+  --sidebar-accent-foreground: #f7fafc; /* Light accent text */
+  --sidebar-border: #718096; /* Darker sidebar border */
+  --sidebar-ring: #9caf88; /* Darker sage green ring */
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
